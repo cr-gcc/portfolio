@@ -2,6 +2,20 @@ import type { Project } from "@sections/projects/types/projects.types";
 
 export const projects: Project[] = [
     {
+        slug: "bitacora-diplomados",
+        name: "Bitácora Diplomados",
+        icon: "GrDocumentText",
+        description: {
+            en: "Web platform for managing diplomas and checking the activity calendar, built with reusable logic through custom hooks and state management via Context API.",
+            es: "Plataforma web para la gestión de diplomados y consulta del calendario de actividades, construida con lógica reutilizable mediante custom hooks y manejo de estado con Context API.",
+        },
+        technologies: ["React", "React-Router", "Context API", "Zod", "Vite", "TypeScript", "Tailwind CSS", "Shadcn", "Axios"],
+        github: "https://github.com/cr-gcc/bitacora-diplomados-r.git",
+        demo: "https://bitacora-diplomados.vercel.app/",
+        typeProject: "Frontend",
+        featured: true,
+    },
+    {
         slug: "cc-master",
         name: "Techconnect Solutions",
         icon: "FaHeadphonesAlt",
@@ -41,7 +55,7 @@ export const projects: Project[] = [
         github: "https://github.com/cr-gcc/pokedex-lab",
         demo: "https://pokedex-lab.vercel.app/",
         typeProject: "Frontend",
-        featured: true,
+        featured: false,
     },
     {
         slug: "cv-creator",
@@ -70,19 +84,5 @@ export const projects: Project[] = [
         demo: "",
         typeProject: "Backend",
         featured: false,
-    },
-    {
-        slug: "bitacora-diplomados",
-        name: "Bitacora Diplomados",
-        icon: "GrDocumentText",
-        description: {
-            en: "It is a website that serves as a platform for managing diplomas and checking the calendar of activities.",
-            es: "Es una página web que sirve como plataforma para la gestión de diplomados y la consulta de calendario de actividades.",
-        },
-        technologies: ["Vue", "Vue-Router", "Pinia", "Pinia Persisted State", "Vite", "Tailwind CSS", "Axios"],
-        github: "https://github.com/cr-gcc/bitacora-diplomados.git",
-        demo: "",
-        typeProject: "Frontend",
-        featured: false,
-    },
+    }
 ];
