@@ -1,24 +1,35 @@
-import { FaHeadphonesAlt } from "react-icons/fa";
-import { IoWalletSharp } from "react-icons/io5";
-import { MdCatchingPokemon } from "react-icons/md";
-import { GrDocumentUser, GrDocumentPerformance, GrDocumentText } from "react-icons/gr";
-import type { IconType } from "@sections/projects/types/projects.types";
+import { FolderCode } from "lucide-react";
+import { DynamicIcon, dynamicIconImports, type IconName } from "lucide-react/dynamic";
 import type { ProjectCardProps } from "@sections/projects/types/projects.types";
-import type { IconType as ReactIconType } from "react-icons";
 import { useLanguage } from "@/context/LanguageContext";
 
-const iconMap: Record<IconType, ReactIconType> = {
-    FaHeadphonesAlt,
-    IoWalletSharp,
-    MdCatchingPokemon,
-    GrDocumentUser,
-    GrDocumentPerformance,
-    GrDocumentText,
-};
+function isLucideIconName(name: string): name is IconName {
+    return Object.prototype.hasOwnProperty.call(dynamicIconImports, name);
+}
+
+const renderFallbackIcon = () => (
+    <FolderCode className="block shrink-0 text-accent" size={22} />
+);
+
+function ProjectIcon({ name }: { name: string }) {
+    const normalizedName = name.trim().toLowerCase();
+
+    if (!isLucideIconName(normalizedName)) {
+        return renderFallbackIcon();
+    }
+
+    return (
+        <DynamicIcon
+            name={normalizedName}
+            className="block shrink-0 text-accent"
+            size={22}
+            fallback={renderFallbackIcon}
+        />
+    );
+}
 
 export function ProjectCard({ project }: ProjectCardProps) {
     const { language } = useLanguage();
-    const Icon = iconMap[project.icon];
     return (
         <article
             className="
@@ -41,7 +52,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 {project.typeProject}
             </span>
             <div className="mb-3 flex items-center gap-3">
-                <Icon className="block text-accent" size={22} />
+                <ProjectIcon name={project.icon} />
                 <h3 className="text-xl font-semibold tracking-tight text-text-primary">
                     {project.name}
                 </h3>

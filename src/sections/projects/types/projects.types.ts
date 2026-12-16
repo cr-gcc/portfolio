@@ -3,8 +3,6 @@ export type LocalizedText = {
     es: string;
 };
 
-export type IconType = "FaHeadphonesAlt" | "IoWalletSharp" | "MdCatchingPokemon" | "GrDocumentUser" | "GrDocumentPerformance" | "GrDocumentText";
-
 export type ProjectType =
     | "Frontend"
     | "Backend"
@@ -13,7 +11,7 @@ export type ProjectType =
 export interface Project {
     slug: string;
     name: string;
-    icon: IconType;
+    icon: string;
     description: LocalizedText;
     technologies: string[];
     github: string;

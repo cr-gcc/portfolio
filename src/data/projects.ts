@@ -4,7 +4,7 @@ export const projects: Project[] = [
     {
         slug: "bitacora-diplomados",
         name: "Bitácora Diplomados",
-        icon: "GrDocumentText",
+        icon: "file-text",
         description: {
             en: "Web platform for managing diplomas and checking the activity calendar, built with reusable logic through custom hooks and state management via Context API.",
             es: "Plataforma web para la gestión de diplomados y consulta del calendario de actividades, construida con lógica reutilizable mediante custom hooks y manejo de estado con Context API.",
@@ -18,7 +18,7 @@ export const projects: Project[] = [
     {
         slug: "cc-master",
         name: "Techconnect Solutions",
-        icon: "FaHeadphonesAlt",
+        icon: "headphones",
         description: {
             en: "It is a little CRM call center solution for agents and admins to manage their leads.",
             es: "Es una pequeña solución CRM para call centers que gestiona agentes y administradores con sus llamadas.",
@@ -32,7 +32,7 @@ export const projects: Project[] = [
     {
         slug: "crypto-wallet",
         name: "CryptoWallet API",
-        icon: "IoWalletSharp",
+        icon: "wallet",
         description: {
             en: "API for managing portfolios, transactions, cryptocurrency prices, and alerts.",
             es: "API para gestionar carteras, transacciones, precios de criptomonedas y alertas.",
@@ -46,7 +46,7 @@ export const projects: Project[] = [
     {
         slug: "pokedex-lab",
         name: "Pokédex Lab",
-        icon: "MdCatchingPokemon",
+        icon: "gamepad-2",
         description: {
             en: "React lab focused on domain-driven architecture, API consumption, and state management.",
             es: "Es un laboratorio de React enfocado en arquitectura orientada a dominios, consumo de API y gestión de estado.",
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     {
         slug: "cv-creator",
         name: "CV Creator",
-        icon: "GrDocumentUser",
+        icon: "file-user",
         description: {
             en: "It is a sort of mini-Canva for creating resumes that allows the user to download them in PDF format. This version implements the application's basic features.",
             es: "Es una especie de mini-Canva para crear currículums que permite al usuario descargarlo en formato PDF. Esta versión implementa las funcionalidades básicas de la aplicación.",
@@ -74,7 +74,7 @@ export const projects: Project[] = [
     {
         slug: "rep_bnt_api",
         name: "API Reporting",
-        icon: "GrDocumentPerformance",
+        icon: "file-chart-column",
         description: {
             en: "It is a web API developed to simplify the management and automation of internal reports. Additionally, it has operational dashboards for decision-making.",
             es: "Es una API web desarrollada para simplificar la gestión y automatización de informes internos. Además de contar con dashboards operativos para toma de decisiones.",

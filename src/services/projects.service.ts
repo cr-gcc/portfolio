@@ -1,7 +1,6 @@
 import { supabase } from "@/lib/supabase";
 import { projects as fallbackProjects } from "@data/projects";
 import type {
-    IconType,
     Project,
     ProjectType,
 } from "@sections/projects/types/projects.types";
@@ -23,7 +22,7 @@ function mapRowToProject(row: ProjectRow): Project {
     return {
         slug: row.slug,
         name: row.name,
-        icon: row.icon as IconType,
+        icon: row.icon,
         description: {
             en: row.description_en,
             es: row.description_es,
